@@ -1,0 +1,60 @@
+﻿<Window x:Class="WpfProyectoEvaluacion1.MonsterDetailWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfProyectoEvaluacion1"
+        mc:Ignorable="d"
+        Title="MonsterCreateWindow" Height="450" Width="800">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Orientation="Vertical" Margin="20">
+            <TextBlock Text="Editar monstruo" 
+                       FontSize="26" 
+                       FontWeight="Bold" 
+                       HorizontalAlignment="Center"/>
+
+            <!-- Entradas de texto -->
+            <TextBlock Text="Nombre:"/>
+            <TextBox x:Name="NameTextBox" Margin="5"/>
+            <TextBlock Text="Tipo:"/>
+            <TextBox x:Name="TypeTextBox" Margin="5"/>
+            <TextBlock Text="CR:"/>
+            <TextBox x:Name="CRTextBox" Margin="5"/>
+            <TextBlock Text="Tamaño:"/>
+            <TextBox x:Name="SizeTextBox"  Margin="5"/>
+            <TextBlock Text="AC:"/>
+            <TextBox x:Name="ACTextBox" Margin="5"/>
+            <TextBlock Text="Vida:"/>
+            <TextBox x:Name="HPTextBox" Margin="5"/>
+            <TextBlock Text="Velocidad:"/>
+            <TextBox x:Name="SpeedTextBox" Margin="5"/>
+            <TextBlock Text="Align:"/>
+            <TextBox x:Name="AlignTextBox" Margin="5"/>
+            <TextBlock Text="Libro de origen:"/>
+            <TextBox x:Name="SourceTextBox" Margin="5"/>
+            <TextBlock Text="URL:"/>
+            <TextBox x:Name="UrlTextBox" Margin="5"/>
+
+            <TextBlock Text="Legendario" Margin="5"/>
+            <CheckBox x:Name="LegendaryCheckBox" Margin="5"/>
+
+            <TextBlock Text="Atributos" FontSize="20" FontWeight="Bold" Margin="5"/>
+            <TextBlock Text="Fuerza:"/>
+            <TextBox x:Name="StrTextBox" Margin="5"/>
+            <TextBlock Text="Destreza:"/>
+            <TextBox x:Name="DexTextBox" Margin="5"/>
+            <TextBlock Text="Constitución:"/>
+            <TextBox x:Name="ConTextBox" Margin="5"/>
+            <TextBlock Text="Inteligencia:"/>
+            <TextBox x:Name="IntTextBox" Margin="5"/>
+            <TextBlock Text="Sabiduría:"/>
+            <TextBox x:Name="WisTextBox" Margin="5"/>
+            <TextBlock Text="Carisma:"/>
+            <TextBox x:Name="ChaTextBox" Margin="5"/>
+
+            <Button Content="Guardar Cambios" Background="Green" Foreground="White" Margin="5" Click="OnSaveClicked"/>
+        </StackPanel>
+    </ScrollViewer>
+
+
+</Window>

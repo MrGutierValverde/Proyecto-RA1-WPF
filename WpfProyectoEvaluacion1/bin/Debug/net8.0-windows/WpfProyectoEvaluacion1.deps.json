@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WpfProyectoEvaluacion1/1.0.0": {
+        "runtime": {
+          "WpfProyectoEvaluacion1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WpfProyectoEvaluacion1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
